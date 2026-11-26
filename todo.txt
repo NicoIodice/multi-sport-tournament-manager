@@ -15,7 +15,7 @@
 
 - Add loading mask on app start while loading data (validate if needed)
 
-- Load files from dropbox files
+- Load files from dropbox files or supabase!
  - Add api token environment variable
 
 - Fixes on Tournaments Landing Page:
